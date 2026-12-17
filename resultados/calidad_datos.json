@@ -1,0 +1,10 @@
+{
+  "pedidos_en_origen": 99441,
+  "no_entregados": 2963,
+  "entregados_sin_fecha_de_entrega": 8,
+  "entregados_antes_de_comprarlos": 0,
+  "entregados_de_2016": 267,
+  "pedidos_que_quedan": 96203,
+  "pedidos_sin_coordenadas": 479,
+  "codigos_postales_con_coordenadas": 19010
+}
