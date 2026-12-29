@@ -1,8 +1,8 @@
 PY ?= python
 
-.PHONY: todo datos bodega modelo graficas pruebas limpiar
+.PHONY: todo datos bodega modelo simulador graficas pruebas limpiar
 
-todo: datos bodega modelo graficas   ## Corre todo (un par de minutos)
+todo: datos bodega modelo simulador graficas   ## Corre todo (unos tres minutos)
 
 datos:                              ## Descarga los CSV de Olist y verifica que sean la versión esperada
 	$(PY) -m datos.descargar
@@ -12,6 +12,9 @@ bodega:                             ## Carga, limpia y arma las variables en Duc
 
 modelo:                             ## Modelos de promesa y de riesgo de retraso
 	$(PY) -m modelo.entrenar
+
+simulador:                          ## Datos de la figura interactiva de la página del proyecto
+	$(PY) -m modelo.simulador
 
 graficas:                           ## Gráfica del README
 	$(PY) -m modelo.graficas

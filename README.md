@@ -16,6 +16,7 @@ Entre junio y agosto de 2018, Olist prometió en promedio 21,4 días de entrega.
 | Pedidos entregados a tiempo | 96,4 % | 96,4 % |
 
 - Esa comparación exige al modelo exactamente la puntualidad que obtuvo Olist. En la práctica, el nivel de prudencia debe definirse antes. Fijándolo con los datos de abril y mayo, el modelo prometió 19,4 días y cumplió el 98,0 %: mejoró ambos indicadores, aunque con menor margen. En abril y mayo los pedidos tardaron 11,4 días en promedio y de junio a agosto 8,6, por lo que el modelo resultó más prudente de lo necesario.
+- El nivel de prudencia es una decisión de negocio: prometer 13,6 días dejaría a tiempo el 91,7 % de los pedidos; prometer 25,4, el 99,2 %. En [la página del proyecto](https://juandavidpachonmoya.com/#p-promesa) se puede mover ese nivel y ver qué tan cerca de la fecha prometida llega cada pedido.
 - Olist modificó su promesa de forma considerable: 28 días en junio y 16 en agosto, mes en el que se retrasó el 6,2 % de los pedidos. El modelo se mantuvo entre 18 y 20 días y cumplió más del 97 % cada mes.
 - El retraso tiene un costo visible. Los pedidos entregados a tiempo reciben en promedio 4,3 estrellas; los tardíos, 2,3, y más de la mitad de ellos recibe una sola estrella.
 - El tiempo se pierde sobre todo en el transporte: un pedido tardío pasa en promedio 27,9 días entre la transportadora y el cliente, frente a 8,0 de uno puntual. En el vendedor la diferencia es menor: 5,6 días frente a 2,6.
@@ -42,11 +43,11 @@ Herramientas: SQL en DuckDB, Python (pandas, scikit-learn, matplotlib, pytest).
 
 ```bash
 pip install -r requirements.txt
-make todo       # datos, bodega, preguntas, modelos y gráfica (un par de minutos)
+make todo       # datos, bodega, preguntas, modelos y gráfica (unos tres minutos)
 make pruebas
 ```
 
-Sin make: `python -m datos.descargar`, `python -m etl.bodega`, `python -m modelo.entrenar` y `python -m modelo.graficas`.
+Sin make: `python -m datos.descargar`, `python -m etl.bodega`, `python -m modelo.entrenar`, `python -m modelo.simulador` y `python -m modelo.graficas`.
 
 Olist publicó los datos [en GitHub](https://github.com/olist/work-at-olist-data) con licencia MIT. El script descarga una versión fija y verifica que los archivos coincidan exactamente con ella.
 

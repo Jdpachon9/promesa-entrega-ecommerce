@@ -5,6 +5,7 @@ import pytest
 
 from etl.bodega import BODEGA, SQL, leer_preguntas
 from modelo.entrenar import PERIODOS, captura, partir, promesa, resumen
+from modelo.simulador import distancia_a_la_promesa
 
 
 def test_distancia_entre_sao_paulo_y_rio():
@@ -26,6 +27,11 @@ def test_la_promesa_redondea_hacia_arriba_y_nunca_es_cero():
 def test_resumen_de_una_promesa():
     r = resumen([5, 10], [5, 11])
     assert r == {"dias_prometidos": 7.5, "a_tiempo": 0.5}
+
+
+def test_distancia_a_la_fecha_prometida():
+    # Dos pedidos llegan tres días antes, uno llega el día prometido y otro, dos días tarde.
+    assert distancia_a_la_promesa([10, 8, 5, 6], [7, 5, 5, 8]) == {-3: 2, 0: 1, 2: 1}
 
 
 def test_revisar_los_de_mas_riesgo():
