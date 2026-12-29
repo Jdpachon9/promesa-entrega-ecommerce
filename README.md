@@ -51,4 +51,4 @@ Sin make: `python -m datos.descargar`, `python -m etl.bodega`, `python -m modelo
 
 Olist publicó los datos [en GitHub](https://github.com/olist/work-at-olist-data) con licencia MIT. El script descarga una versión fija y verifica que los archivos coincidan exactamente con ella.
 
-El código se desarrolló con asistencia de inteligencia artificial. La elección del problema, el diseño de la evaluación y la lectura de los resultados son de mi autoría.
+El proyecto se desarrolló con asistencia de inteligencia artificial, que abarcó el código y el planteamiento de la evaluación.
