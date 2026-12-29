@@ -1,3 +1,5 @@
+<p><a href="https://juandavidpachonmoya.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/marca/jd-linea-claro.svg"><img src="docs/marca/jd-linea.svg" alt="Juan David Pachón Moya" height="32"></picture></a></p>
+
 # Promesa de entrega en comercio electrónico
 
 Al finalizar una compra en línea, la tienda le indica al cliente la fecha en que recibirá el pedido. Si promete demasiado tiempo, el cliente compra en otra parte; si promete poco y no cumple, llega la reseña de una estrella. Con 96 mil pedidos reales de Olist, una plataforma brasileña de comercio electrónico, busqué una promesa más corta que no aumentara los retrasos.

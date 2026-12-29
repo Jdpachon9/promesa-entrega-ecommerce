@@ -9,6 +9,20 @@ import matplotlib.pyplot as plt
 
 RAIZ = Path(__file__).resolve().parents[1]
 SALIDA = RAIZ / "docs" / "img"
+
+LOGO = RAIZ / "docs" / "marca" / "jd-simbolo.png"
+
+
+def firmar(fig):
+    """Marca de agua: el símbolo de Juan David Pachón Moya, arriba a la derecha, como en sus demás proyectos."""
+    if not LOGO.exists():
+        return
+    logo = plt.imread(LOGO)
+    alto = 0.075
+    ancho = alto * fig.get_figheight() / fig.get_figwidth() * logo.shape[1] / logo.shape[0]
+    eje = fig.add_axes([0.995 - ancho, 0.985 - alto, ancho, alto])
+    eje.imshow(logo, alpha=0.55)
+    eje.axis("off")
 AZUL, NARANJA, GRIS = "#2b6cb0", "#dd6b20", "#555555"
 
 
@@ -58,6 +72,7 @@ def main():
     fig.tight_layout()
 
     SALIDA.mkdir(parents=True, exist_ok=True)
+    firmar(fig)
     fig.savefig(SALIDA / "promesa_vs_puntualidad.png")
     print("Gráfica en", SALIDA / "promesa_vs_puntualidad.png")
 
