@@ -7,3 +7,17 @@ __pycache__/
 .pytest_cache/
 .venv/
 .DS_Store
+
+# Claves y credenciales: nunca se suben
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets.toml
+credenciales*.json
+credentials*.json
+client_secret*.json
+service-account*.json
+cuenta*.json
